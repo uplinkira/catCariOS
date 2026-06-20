@@ -1,0 +1,19 @@
+# Xcode
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+# macOS
+.DS_Store
+._*
+# xcodeproj user data
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+# SPM
+.build/
+.swiftpm/
+# Docs
+docs/

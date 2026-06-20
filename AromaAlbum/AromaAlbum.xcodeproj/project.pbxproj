@@ -1,0 +1,718 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00BB7123FBEED1C47E4E8A9E /* Features/Home/HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7350D95B67EC030D0C932C56 /* Features/Home/HomeView.swift */; };
+		0303D1ED0EA2E9EF6763BA13 /* Components/Scent/BottleLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3340FC4494B405DD18537B9F /* Components/Scent/BottleLevel.swift */; };
+		076DAF41A83C31A911821910 /* Components/Cards/GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2350DED10F1DB29EC8E9839 /* Components/Cards/GlassCard.swift */; };
+		0B55558C7AB13DF64AE2459D /* Theme/Color+Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFE9F5A392C017E2C5D8B72B /* Theme/Color+Brand.swift */; };
+		0B6D9191C9FC9399056502A5 /* Mock/MockBottles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B568BF67BDC157635C7A64C /* Mock/MockBottles.swift */; };
+		0CC670BF051D41F498E5C42D /* Features/Sharing/QRCodeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 366BC1055C02082312156DF2 /* Features/Sharing/QRCodeGenerator.swift */; };
+		0EA6BBAFD36E1F41FB0731D1 /* Features/Onboarding/OnboardingSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19073981744FD4388F5975F1 /* Features/Onboarding/OnboardingSlide.swift */; };
+		0F1746220D0F5E1E7353ADC0 /* Features/Album/AlbumFilterBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 175A5097E44900B61B0F69F3 /* Features/Album/AlbumFilterBar.swift */; };
+		13504A7508DB3BF5C13FEBC2 /* Components/Buttons/BrandButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC64A6E0223B8A7EC045D28B /* Components/Buttons/BrandButton.swift */; };
+		137E20C34975DD9437CBE6F5 /* Models/Memory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6C2DD757C5676966510A566 /* Models/Memory.swift */; };
+		15DFDDE4B7AB70054D6230DB /* Components/Media/HeroBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0CBD3AEC9DBC976D883B833 /* Components/Media/HeroBanner.swift */; };
+		177B8EAA58E2873E0201C5C5 /* Components/Device/CatDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D019D8EB8AEC5411016C0D8 /* Components/Device/CatDeviceView.swift */; };
+		2199AC2760DA8BCC02B62AD3 /* Theme/Font+Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83DE5FC5A724175AEA0D5D78 /* Theme/Font+Typography.swift */; };
+		228A47D0A590D9A00FE466A7 /* Features/Me/AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D8E064C50FBB9B0971EBC3 /* Features/Me/AboutView.swift */; };
+		251279432F6A917458D24420 /* Components/Buttons/SprayHoldButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C5DF26172A85C9C84C5C4D /* Components/Buttons/SprayHoldButton.swift */; };
+		25C713B456F9CE54565A1B50 /* Mock/MockUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78FF4757D77571AEA308315B /* Mock/MockUser.swift */; };
+		281A82FA42DD5B12D0185C27 /* Mock/MockScentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728AB347493CFDAB935B5256 /* Mock/MockScentLibrary.swift */; };
+		2BD85F14BA3953E3A610A031 /* Features/Me/SkinPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0421EF35631D0D668E7DE2C /* Features/Me/SkinPickerView.swift */; };
+		2EEB6BAFE0D9A6180FBB04D3 /* Theme/Radius.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67DDBD1068E976F65C762531 /* Theme/Radius.swift */; };
+		3DDB8A3D24105819FCEF7814 /* Features/Me/DeviceManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D7BD7FB5D5318A196449367 /* Features/Me/DeviceManageView.swift */; };
+		468DB44BA0392BF5D600CCB5 /* Components/Media/LiveImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 313C3A69AC3BEF28944517D1 /* Components/Media/LiveImageView.swift */; };
+		47D71F454D15735505D6DE45 /* Models/Subscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDDEA57F4E2AA3CE7CED709 /* Models/Subscription.swift */; };
+		480332E9F0BBF6AA4B62AD5D /* Mock/MockDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03893BC14D1EB9764CB5BEA6 /* Mock/MockDevice.swift */; };
+		49BEB11E25F7791C0E1CF8AC /* Features/Scents/SeasonalCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2717281A7A0C90DDFD7AB655 /* Features/Scents/SeasonalCarousel.swift */; };
+		4BD07428F832026DD4DB4C93 /* Features/Capture/CaptureStep_Spraying.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F53AA62B9F41C795640164 /* Features/Capture/CaptureStep_Spraying.swift */; };
+		4DE80515A6348A534E94FDED /* Features/Album/MemoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3E13242479BD570448A853D /* Features/Album/MemoryDetailView.swift */; };
+		4EFCC0CC4E1984EAA2361EAC /* Components/Buttons/GhostButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B78EA4D9D6F5E7734D98688A /* Components/Buttons/GhostButton.swift */; };
+		4F2F78B27F6F06CD2F3561C8 /* Features/Capture/CaptureStep_AIChoosing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C258B7B3E0F177B1B2AC36D6 /* Features/Capture/CaptureStep_AIChoosing.swift */; };
+		54878EF572C9A3CCF8D05DC7 /* App/LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD13A4AB300DE0DB706839A /* App/LaunchScreenView.swift */; };
+		5750F55B978A5329094F2AD2 /* Components/Misc/EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC6816A92888CBD2A6AF8B06 /* Components/Misc/EmptyStateView.swift */; };
+		59532C20542C4D1A187F7956 /* Features/Capture/CaptureSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2673127691045B9AACACDC7 /* Features/Capture/CaptureSheet.swift */; };
+		5A00CF0783496FE9169B9B21 /* Features/Album/MemoryDetail+ScentSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1671566148C6335ABAA309D /* Features/Album/MemoryDetail+ScentSection.swift */; };
+		5D2D4BA174B9A1F167E8B590 /* Models/EmotionTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 578819C6AD5AB378EFBEDB68 /* Models/EmotionTag.swift */; };
+		61D68CAE4F3A0AF4392C45E4 /* Models/BottleSlot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10D5B40CC432262E6962F4BF /* Models/BottleSlot.swift */; };
+		632A8C6334C7858EA804CD83 /* Features/Home/CurrentMoodSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF5508DBCCDF6036BD0E8614 /* Features/Home/CurrentMoodSection.swift */; };
+		658107297E9B67BA3BB9931E /* Features/Sharing/QRShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D306B54EAD9E57BDA20121BC /* Features/Sharing/QRShareSheet.swift */; };
+		65B0039CCECDB366574A4660 /* Models/ScentFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CB43711BC86BCE406F86887 /* Models/ScentFamily.swift */; };
+		6BA9A7300A205E15E89DC9E4 /* Features/Me/MeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0784C5C862840B98405ADE7A /* Features/Me/MeView.swift */; };
+		6E510BBF4DD62C0F29EEDB7F /* Features/Onboarding/OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85DC3FCA5A4DCAC61659CD52 /* Features/Onboarding/OnboardingView.swift */; };
+		6F59D1D1B6CBFE52DB14BEF1 /* Features/Home/DeviceStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDB2D315E4222411C095B6C /* Features/Home/DeviceStatusCard.swift */; };
+		73A326963651FE647E1A597F /* Mock/MockChat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 517944814707764C72FCBCF4 /* Mock/MockChat.swift */; };
+		7419A3460C557BC440BEF2AC /* Theme/Shadow+Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E26BA66BC28E0A997894EFD /* Theme/Shadow+Style.swift */; };
+		77F03D9AB7C60CF7826166AF /* Models/SceneType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86B27E9DCA3A2F3B224ADE68 /* Models/SceneType.swift */; };
+		7A4FB2F50DFDAC8C2E6313C7 /* Components/Misc/ChatBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3583C079952A05916E47F3B /* Components/Misc/ChatBubble.swift */; };
+		7A6566C60C601DD5885E66F9 /* Features/Companion/CompanionMessageList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE7B41C959D0E6F0FAAB6AD /* Features/Companion/CompanionMessageList.swift */; };
+		7B827E48771170912E1FB8C6 /* Features/Scents/SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABC10A10FB437A100BD68DA /* Features/Scents/SubscriptionView.swift */; };
+		895C32B1DC6F7CCA5623DBB8 /* Components/Cards/ScentBottleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F658D9F90C59659CEFDB507 /* Components/Cards/ScentBottleCard.swift */; };
+		8A4C7C8A6EA9422B8C186CE4 /* Features/Album/MemoryEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 411D1D25F78DDDD5C11B9FF7 /* Features/Album/MemoryEditView.swift */; };
+		8C7A6CFE02D0F785C7C88B45 /* Features/Capture/CaptureStep_LiveShot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D2C86D06D832627333F1AE /* Features/Capture/CaptureStep_LiveShot.swift */; };
+		8E7FB72AAA02E2135499A2B0 /* Components/Scent/ScentTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D50625877D8EEE3E4312AA5 /* Components/Scent/ScentTimeline.swift */; };
+		9A1DC94404CFD941F9D75626 /* App/RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65F1753A4261E6276CAD281 /* App/RootTabView.swift */; };
+		9AC1ED9952171135A5750A13 /* Features/Album/MemoryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F301131506B82F7404DF8B /* Features/Album/MemoryMapView.swift */; };
+		9DF72B956E2C2B13CEBB65B3 /* Theme/Color+Scent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42F3DBAE9A32AD3873BE501 /* Theme/Color+Scent.swift */; };
+		9E01C9C7639A8F85EA66E2C4 /* Features/Scents/ScentLibrarySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C13BC89764935DD5CD67B74A /* Features/Scents/ScentLibrarySection.swift */; };
+		9FBEF18D83E212890FB0261F /* App/AromaAlbumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753A69BDE68E56BA3259C45E /* App/AromaAlbumApp.swift */; };
+		A2011CB796E997C795E6E44D /* Features/Scents/ScentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD318CCBB4BBF9A2852436E /* Features/Scents/ScentDetailView.swift */; };
+		A2FBC22E9862EB92C6B2F885 /* Models/DeviceSkin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631AC63B05414C6F72875EB1 /* Models/DeviceSkin.swift */; };
+		A86732D4B99A18C66A8A263C /* Features/Home/LatestMemoryStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BCE66032941D83DA08BEDA /* Features/Home/LatestMemoryStrip.swift */; };
+		AC048DA1CC3987623CD3EA6C /* Features/Album/AlbumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D5B00B564B3AFF3E6E53FA /* Features/Album/AlbumView.swift */; };
+		AC4AB035B40704EE8174698E /* Theme/Haptic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F37D69ED57AAA23880726F7 /* Theme/Haptic.swift */; };
+		B9770061DDCD229C71A3F89B /* Features/Me/ProfileHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A3A734CC89AEB36F4739F9 /* Features/Me/ProfileHeader.swift */; };
+		BB000000000000000000BBBB /* Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F85CA6148233C462411756BD /* Resources/Assets.xcassets */; };
+		C0214D88AFDC9573FE51194C /* Mock/MockMemories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C1A81AD812808906A0C894D /* Mock/MockMemories.swift */; };
+		C46B30D523AD3FAF7EEF4E9D /* Components/Misc/LoadingDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D984CC837A0AD6BD8E75F9 /* Components/Misc/LoadingDots.swift */; };
+		C47AAB0C53E3DFA9008CBBF6 /* Components/Device/SprayParticleEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = F311A90723F0F151642D2B59 /* Components/Device/SprayParticleEffect.swift */; };
+		C870449893F8C74E9A9E14B9 /* App/AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E4B24E94222076DA8E8654 /* App/AppState.swift */; };
+		CC2248BB95F8E1503EBFA082 /* Features/Capture/CaptureStep_Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48CB48B1F549A394D8CE335A /* Features/Capture/CaptureStep_Result.swift */; };
+		CC6FA8403B52F0CBDE0BE3FC /* Components/Cards/MemoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F143A5A6AF7B11806E5222A /* Components/Cards/MemoryCard.swift */; };
+		CFE5773BEB845D1457A7F67D /* Features/Scents/BottlePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F39338C05B53FD3B85E40228 /* Features/Scents/BottlePanel.swift */; };
+		D32C49AB4F881A9D09FCC99D /* Features/Scents/ScentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716879C342261F2A24398055 /* Features/Scents/ScentsView.swift */; };
+		D9C99FB9C67B46A6DF1FD273 /* Features/Home/QuickSprayBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A534E5BEB1723A556019572B /* Features/Home/QuickSprayBar.swift */; };
+		DBB3C2FAE00605647FFEA373 /* Features/Pairing/DevicePairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FB81B7952A63B64603334E2 /* Features/Pairing/DevicePairingView.swift */; };
+		DC84E74871367613DA93BB37 /* Features/Capture/CaptureStep_Wakeup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D7E2A41C868079329F2BA1 /* Features/Capture/CaptureStep_Wakeup.swift */; };
+		E0C1F06D8ECE5BE7A3FF23EA /* Features/Me/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A5C2D37201027ADB4465A3 /* Features/Me/SettingsView.swift */; };
+		E1BF30A632610AF3E518E89A /* Components/Scent/ScentChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F2CDD1C6D5930320E0D44C /* Components/Scent/ScentChip.swift */; };
+		E21CE78A912F1EF57CB1EF94 /* Features/Companion/AICompanionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF255D61BBF351ABB85B1B0C /* Features/Companion/AICompanionSheet.swift */; };
+		F3669726FD20C4C059811EEC /* Features/Album/MemoryDetail+ActionsBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ADF44C13B31F0C7ED78CAA2 /* Features/Album/MemoryDetail+ActionsBar.swift */; };
+		F380E2F8B42B9883CAA7FE4C /* Models/ScentRecipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69623B22F2F45428278EBB04 /* Models/ScentRecipe.swift */; };
+		F5F918EF10F5999233045D11 /* Theme/Spacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A6E2A546D63A804D98FEA0 /* Theme/Spacing.swift */; };
+		F7A536600728C3D09A27EC99 /* Components/Device/WakeOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E85286F7E6D68D0B269DBDE /* Components/Device/WakeOrb.swift */; };
+		FD068EBACB078BC6521AEC5C /* Models/User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26518917E535558DE5BA37FA /* Models/User.swift */; };
+		FD2CA291905D067F33EDACEA /* Models/Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7707F5EFDACD68AA9003C67C /* Models/Device.swift */; };
+		FE8EDBF1CBDEC7BBCB553EA2 /* Components/Scent/ScentRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334078A26B93481CBB206E8D /* Components/Scent/ScentRing.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03893BC14D1EB9764CB5BEA6 /* Mock/MockDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockDevice.swift; sourceTree = "<group>"; };
+		0784C5C862840B98405ADE7A /* Features/Me/MeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/MeView.swift; sourceTree = "<group>"; };
+		08F301131506B82F7404DF8B /* Features/Album/MemoryMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Album/MemoryMapView.swift; sourceTree = "<group>"; };
+		09D7E2A41C868079329F2BA1 /* Features/Capture/CaptureStep_Wakeup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureStep_Wakeup.swift; sourceTree = "<group>"; };
+		0B568BF67BDC157635C7A64C /* Mock/MockBottles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockBottles.swift; sourceTree = "<group>"; };
+		10D5B40CC432262E6962F4BF /* Models/BottleSlot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/BottleSlot.swift; sourceTree = "<group>"; };
+		175A5097E44900B61B0F69F3 /* Features/Album/AlbumFilterBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Album/AlbumFilterBar.swift; sourceTree = "<group>"; };
+		19073981744FD4388F5975F1 /* Features/Onboarding/OnboardingSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingSlide.swift; sourceTree = "<group>"; };
+		1CDDEA57F4E2AA3CE7CED709 /* Models/Subscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Subscription.swift; sourceTree = "<group>"; };
+		24CDD333F5370C3383B285F7 /* Resources/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Resources/Info.plist; sourceTree = "<group>"; };
+		26518917E535558DE5BA37FA /* Models/User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/User.swift; sourceTree = "<group>"; };
+		2717281A7A0C90DDFD7AB655 /* Features/Scents/SeasonalCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/SeasonalCarousel.swift; sourceTree = "<group>"; };
+		2E26BA66BC28E0A997894EFD /* Theme/Shadow+Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme/Shadow+Style.swift"; sourceTree = "<group>"; };
+		313C3A69AC3BEF28944517D1 /* Components/Media/LiveImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Media/LiveImageView.swift; sourceTree = "<group>"; };
+		334078A26B93481CBB206E8D /* Components/Scent/ScentRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Scent/ScentRing.swift; sourceTree = "<group>"; };
+		3340FC4494B405DD18537B9F /* Components/Scent/BottleLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Scent/BottleLevel.swift; sourceTree = "<group>"; };
+		366BC1055C02082312156DF2 /* Features/Sharing/QRCodeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Sharing/QRCodeGenerator.swift; sourceTree = "<group>"; };
+		3CB43711BC86BCE406F86887 /* Models/ScentFamily.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ScentFamily.swift; sourceTree = "<group>"; };
+		3E85286F7E6D68D0B269DBDE /* Components/Device/WakeOrb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Device/WakeOrb.swift; sourceTree = "<group>"; };
+		3F143A5A6AF7B11806E5222A /* Components/Cards/MemoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Cards/MemoryCard.swift; sourceTree = "<group>"; };
+		411D1D25F78DDDD5C11B9FF7 /* Features/Album/MemoryEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Album/MemoryEditView.swift; sourceTree = "<group>"; };
+		48CB48B1F549A394D8CE335A /* Features/Capture/CaptureStep_Result.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureStep_Result.swift; sourceTree = "<group>"; };
+		4D019D8EB8AEC5411016C0D8 /* Components/Device/CatDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Device/CatDeviceView.swift; sourceTree = "<group>"; };
+		517944814707764C72FCBCF4 /* Mock/MockChat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockChat.swift; sourceTree = "<group>"; };
+		51E4B24E94222076DA8E8654 /* App/AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppState.swift; sourceTree = "<group>"; };
+		578819C6AD5AB378EFBEDB68 /* Models/EmotionTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/EmotionTag.swift; sourceTree = "<group>"; };
+		5F658D9F90C59659CEFDB507 /* Components/Cards/ScentBottleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Cards/ScentBottleCard.swift; sourceTree = "<group>"; };
+		631AC63B05414C6F72875EB1 /* Models/DeviceSkin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/DeviceSkin.swift; sourceTree = "<group>"; };
+		67DDBD1068E976F65C762531 /* Theme/Radius.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme/Radius.swift; sourceTree = "<group>"; };
+		69623B22F2F45428278EBB04 /* Models/ScentRecipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ScentRecipe.swift; sourceTree = "<group>"; };
+		69D5B00B564B3AFF3E6E53FA /* Features/Album/AlbumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Album/AlbumView.swift; sourceTree = "<group>"; };
+		6D7BD7FB5D5318A196449367 /* Features/Me/DeviceManageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/DeviceManageView.swift; sourceTree = "<group>"; };
+		716879C342261F2A24398055 /* Features/Scents/ScentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/ScentsView.swift; sourceTree = "<group>"; };
+		728AB347493CFDAB935B5256 /* Mock/MockScentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockScentLibrary.swift; sourceTree = "<group>"; };
+		7350D95B67EC030D0C932C56 /* Features/Home/HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/HomeView.swift; sourceTree = "<group>"; };
+		753A69BDE68E56BA3259C45E /* App/AromaAlbumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AromaAlbumApp.swift; sourceTree = "<group>"; };
+		75D984CC837A0AD6BD8E75F9 /* Components/Misc/LoadingDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Misc/LoadingDots.swift; sourceTree = "<group>"; };
+		7707F5EFDACD68AA9003C67C /* Models/Device.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Device.swift; sourceTree = "<group>"; };
+		78FF4757D77571AEA308315B /* Mock/MockUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockUser.swift; sourceTree = "<group>"; };
+		7ABC10A10FB437A100BD68DA /* Features/Scents/SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/SubscriptionView.swift; sourceTree = "<group>"; };
+		7BD13A4AB300DE0DB706839A /* App/LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/LaunchScreenView.swift; sourceTree = "<group>"; };
+		7D50625877D8EEE3E4312AA5 /* Components/Scent/ScentTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Scent/ScentTimeline.swift; sourceTree = "<group>"; };
+		80BCE66032941D83DA08BEDA /* Features/Home/LatestMemoryStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/LatestMemoryStrip.swift; sourceTree = "<group>"; };
+		83A6E2A546D63A804D98FEA0 /* Theme/Spacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme/Spacing.swift; sourceTree = "<group>"; };
+		83DE5FC5A724175AEA0D5D78 /* Theme/Font+Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme/Font+Typography.swift"; sourceTree = "<group>"; };
+		85DC3FCA5A4DCAC61659CD52 /* Features/Onboarding/OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingView.swift; sourceTree = "<group>"; };
+		86B27E9DCA3A2F3B224ADE68 /* Models/SceneType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SceneType.swift; sourceTree = "<group>"; };
+		8BE7B41C959D0E6F0FAAB6AD /* Features/Companion/CompanionMessageList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Companion/CompanionMessageList.swift; sourceTree = "<group>"; };
+		8F37D69ED57AAA23880726F7 /* Theme/Haptic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme/Haptic.swift; sourceTree = "<group>"; };
+		91D2C86D06D832627333F1AE /* Features/Capture/CaptureStep_LiveShot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureStep_LiveShot.swift; sourceTree = "<group>"; };
+		9ADF44C13B31F0C7ED78CAA2 /* Features/Album/MemoryDetail+ActionsBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Album/MemoryDetail+ActionsBar.swift"; sourceTree = "<group>"; };
+		9C1A81AD812808906A0C894D /* Mock/MockMemories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mock/MockMemories.swift; sourceTree = "<group>"; };
+		9FB81B7952A63B64603334E2 /* Features/Pairing/DevicePairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Pairing/DevicePairingView.swift; sourceTree = "<group>"; };
+		A2673127691045B9AACACDC7 /* Features/Capture/CaptureSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureSheet.swift; sourceTree = "<group>"; };
+		A3F2CDD1C6D5930320E0D44C /* Components/Scent/ScentChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Scent/ScentChip.swift; sourceTree = "<group>"; };
+		A534E5BEB1723A556019572B /* Features/Home/QuickSprayBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/QuickSprayBar.swift; sourceTree = "<group>"; };
+		A65F1753A4261E6276CAD281 /* App/RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RootTabView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AAAA /* AromaAlbum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AromaAlbum.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACD318CCBB4BBF9A2852436E /* Features/Scents/ScentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/ScentDetailView.swift; sourceTree = "<group>"; };
+		B0421EF35631D0D668E7DE2C /* Features/Me/SkinPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/SkinPickerView.swift; sourceTree = "<group>"; };
+		B78EA4D9D6F5E7734D98688A /* Components/Buttons/GhostButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Buttons/GhostButton.swift; sourceTree = "<group>"; };
+		BF5508DBCCDF6036BD0E8614 /* Features/Home/CurrentMoodSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/CurrentMoodSection.swift; sourceTree = "<group>"; };
+		BFDB2D315E4222411C095B6C /* Features/Home/DeviceStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/DeviceStatusCard.swift; sourceTree = "<group>"; };
+		C13BC89764935DD5CD67B74A /* Features/Scents/ScentLibrarySection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/ScentLibrarySection.swift; sourceTree = "<group>"; };
+		C258B7B3E0F177B1B2AC36D6 /* Features/Capture/CaptureStep_AIChoosing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureStep_AIChoosing.swift; sourceTree = "<group>"; };
+		C42F3DBAE9A32AD3873BE501 /* Theme/Color+Scent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme/Color+Scent.swift"; sourceTree = "<group>"; };
+		D0D8E064C50FBB9B0971EBC3 /* Features/Me/AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/AboutView.swift; sourceTree = "<group>"; };
+		D1671566148C6335ABAA309D /* Features/Album/MemoryDetail+ScentSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Album/MemoryDetail+ScentSection.swift"; sourceTree = "<group>"; };
+		D2350DED10F1DB29EC8E9839 /* Components/Cards/GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Cards/GlassCard.swift; sourceTree = "<group>"; };
+		D306B54EAD9E57BDA20121BC /* Features/Sharing/QRShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Sharing/QRShareSheet.swift; sourceTree = "<group>"; };
+		D3583C079952A05916E47F3B /* Components/Misc/ChatBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Misc/ChatBubble.swift; sourceTree = "<group>"; };
+		D4C5DF26172A85C9C84C5C4D /* Components/Buttons/SprayHoldButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Buttons/SprayHoldButton.swift; sourceTree = "<group>"; };
+		DFE9F5A392C017E2C5D8B72B /* Theme/Color+Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme/Color+Brand.swift"; sourceTree = "<group>"; };
+		E0F53AA62B9F41C795640164 /* Features/Capture/CaptureStep_Spraying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Capture/CaptureStep_Spraying.swift; sourceTree = "<group>"; };
+		E3E13242479BD570448A853D /* Features/Album/MemoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Album/MemoryDetailView.swift; sourceTree = "<group>"; };
+		EC64A6E0223B8A7EC045D28B /* Components/Buttons/BrandButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Buttons/BrandButton.swift; sourceTree = "<group>"; };
+		EC6816A92888CBD2A6AF8B06 /* Components/Misc/EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Misc/EmptyStateView.swift; sourceTree = "<group>"; };
+		F0CBD3AEC9DBC976D883B833 /* Components/Media/HeroBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Media/HeroBanner.swift; sourceTree = "<group>"; };
+		F1A3A734CC89AEB36F4739F9 /* Features/Me/ProfileHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/ProfileHeader.swift; sourceTree = "<group>"; };
+		F311A90723F0F151642D2B59 /* Components/Device/SprayParticleEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components/Device/SprayParticleEffect.swift; sourceTree = "<group>"; };
+		F39338C05B53FD3B85E40228 /* Features/Scents/BottlePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Scents/BottlePanel.swift; sourceTree = "<group>"; };
+		F3A5C2D37201027ADB4465A3 /* Features/Me/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Me/SettingsView.swift; sourceTree = "<group>"; };
+		F6C2DD757C5676966510A566 /* Models/Memory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Memory.swift; sourceTree = "<group>"; };
+		F85CA6148233C462411756BD /* Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+		FF255D61BBF351ABB85B1B0C /* Features/Companion/AICompanionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Companion/AICompanionSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9576FE3DE7E58EC837F1D7D3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00CDDD51FAAF9CFCD739C555 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D64B23FB9C8BC2809466651D /* Home */,
+				8E45CA3BFD7526DE326D3592 /* Album */,
+				08CA116DC197BF36F15C5829 /* Capture */,
+				324EA90E291AC04B94DF710D /* Scents */,
+				4E6E2145F9096B6A833E6D63 /* Companion */,
+				1FE6E8E8B4EBA7EDD52D9BA5 /* Me */,
+				E3E807DC539287A382F2ECE9 /* Onboarding */,
+				4021A026C55DA154161375DC /* Pairing */,
+				B52270582359BDBD2C6AA4DD /* Sharing */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		0593E5C8D70011FB87A4DEE3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2C986BBAA73E85FCC036186B /* Buttons */,
+				444A9E924CD3837A27C37809 /* Cards */,
+				ECF0CA8A6AE5AE34E98CC2C7 /* Scent */,
+				876F50FDED56524852A306F2 /* Device */,
+				52E1782055DA7698B8750E61 /* Media */,
+				97FCD282B3B5F0944C93908A /* Misc */,
+			);
+			name = Components;
+			sourceTree = "<group>";
+		};
+		08CA116DC197BF36F15C5829 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				A2673127691045B9AACACDC7 /* Features/Capture/CaptureSheet.swift */,
+				09D7E2A41C868079329F2BA1 /* Features/Capture/CaptureStep_Wakeup.swift */,
+				91D2C86D06D832627333F1AE /* Features/Capture/CaptureStep_LiveShot.swift */,
+				C258B7B3E0F177B1B2AC36D6 /* Features/Capture/CaptureStep_AIChoosing.swift */,
+				E0F53AA62B9F41C795640164 /* Features/Capture/CaptureStep_Spraying.swift */,
+				48CB48B1F549A394D8CE335A /* Features/Capture/CaptureStep_Result.swift */,
+			);
+			name = Capture;
+			sourceTree = "<group>";
+		};
+		1FE6E8E8B4EBA7EDD52D9BA5 /* Me */ = {
+			isa = PBXGroup;
+			children = (
+				0784C5C862840B98405ADE7A /* Features/Me/MeView.swift */,
+				F1A3A734CC89AEB36F4739F9 /* Features/Me/ProfileHeader.swift */,
+				6D7BD7FB5D5318A196449367 /* Features/Me/DeviceManageView.swift */,
+				B0421EF35631D0D668E7DE2C /* Features/Me/SkinPickerView.swift */,
+				F3A5C2D37201027ADB4465A3 /* Features/Me/SettingsView.swift */,
+				D0D8E064C50FBB9B0971EBC3 /* Features/Me/AboutView.swift */,
+			);
+			name = Me;
+			sourceTree = "<group>";
+		};
+		2C986BBAA73E85FCC036186B /* Buttons */ = {
+			isa = PBXGroup;
+			children = (
+				EC64A6E0223B8A7EC045D28B /* Components/Buttons/BrandButton.swift */,
+				B78EA4D9D6F5E7734D98688A /* Components/Buttons/GhostButton.swift */,
+				D4C5DF26172A85C9C84C5C4D /* Components/Buttons/SprayHoldButton.swift */,
+			);
+			name = Buttons;
+			sourceTree = "<group>";
+		};
+		2F59433C8B084ADAE9B8DA52 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F6C2DD757C5676966510A566 /* Models/Memory.swift */,
+				69623B22F2F45428278EBB04 /* Models/ScentRecipe.swift */,
+				3CB43711BC86BCE406F86887 /* Models/ScentFamily.swift */,
+				10D5B40CC432262E6962F4BF /* Models/BottleSlot.swift */,
+				7707F5EFDACD68AA9003C67C /* Models/Device.swift */,
+				631AC63B05414C6F72875EB1 /* Models/DeviceSkin.swift */,
+				578819C6AD5AB378EFBEDB68 /* Models/EmotionTag.swift */,
+				86B27E9DCA3A2F3B224ADE68 /* Models/SceneType.swift */,
+				26518917E535558DE5BA37FA /* Models/User.swift */,
+				1CDDEA57F4E2AA3CE7CED709 /* Models/Subscription.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		324EA90E291AC04B94DF710D /* Scents */ = {
+			isa = PBXGroup;
+			children = (
+				716879C342261F2A24398055 /* Features/Scents/ScentsView.swift */,
+				F39338C05B53FD3B85E40228 /* Features/Scents/BottlePanel.swift */,
+				C13BC89764935DD5CD67B74A /* Features/Scents/ScentLibrarySection.swift */,
+				ACD318CCBB4BBF9A2852436E /* Features/Scents/ScentDetailView.swift */,
+				2717281A7A0C90DDFD7AB655 /* Features/Scents/SeasonalCarousel.swift */,
+				7ABC10A10FB437A100BD68DA /* Features/Scents/SubscriptionView.swift */,
+			);
+			name = Scents;
+			sourceTree = "<group>";
+		};
+		342A86E4FCC07F55E6820D64 /* Mock */ = {
+			isa = PBXGroup;
+			children = (
+				9C1A81AD812808906A0C894D /* Mock/MockMemories.swift */,
+				0B568BF67BDC157635C7A64C /* Mock/MockBottles.swift */,
+				728AB347493CFDAB935B5256 /* Mock/MockScentLibrary.swift */,
+				03893BC14D1EB9764CB5BEA6 /* Mock/MockDevice.swift */,
+				78FF4757D77571AEA308315B /* Mock/MockUser.swift */,
+				517944814707764C72FCBCF4 /* Mock/MockChat.swift */,
+			);
+			name = Mock;
+			sourceTree = "<group>";
+		};
+		3E8082FB7602084E265916C3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F85CA6148233C462411756BD /* Resources/Assets.xcassets */,
+				24CDD333F5370C3383B285F7 /* Resources/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		4021A026C55DA154161375DC /* Pairing */ = {
+			isa = PBXGroup;
+			children = (
+				9FB81B7952A63B64603334E2 /* Features/Pairing/DevicePairingView.swift */,
+			);
+			name = Pairing;
+			sourceTree = "<group>";
+		};
+		444A9E924CD3837A27C37809 /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				D2350DED10F1DB29EC8E9839 /* Components/Cards/GlassCard.swift */,
+				3F143A5A6AF7B11806E5222A /* Components/Cards/MemoryCard.swift */,
+				5F658D9F90C59659CEFDB507 /* Components/Cards/ScentBottleCard.swift */,
+			);
+			name = Cards;
+			sourceTree = "<group>";
+		};
+		45E320F45A715B000F91145B /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				DFE9F5A392C017E2C5D8B72B /* Theme/Color+Brand.swift */,
+				C42F3DBAE9A32AD3873BE501 /* Theme/Color+Scent.swift */,
+				83DE5FC5A724175AEA0D5D78 /* Theme/Font+Typography.swift */,
+				83A6E2A546D63A804D98FEA0 /* Theme/Spacing.swift */,
+				67DDBD1068E976F65C762531 /* Theme/Radius.swift */,
+				2E26BA66BC28E0A997894EFD /* Theme/Shadow+Style.swift */,
+				8F37D69ED57AAA23880726F7 /* Theme/Haptic.swift */,
+			);
+			name = Theme;
+			sourceTree = "<group>";
+		};
+		4E6E2145F9096B6A833E6D63 /* Companion */ = {
+			isa = PBXGroup;
+			children = (
+				FF255D61BBF351ABB85B1B0C /* Features/Companion/AICompanionSheet.swift */,
+				8BE7B41C959D0E6F0FAAB6AD /* Features/Companion/CompanionMessageList.swift */,
+			);
+			name = Companion;
+			sourceTree = "<group>";
+		};
+		519563461DF6F0A063089065 /* AromaAlbum */ = {
+			isa = PBXGroup;
+			children = (
+				D3DC7531C6C3954D453D8C48 /* App */,
+				45E320F45A715B000F91145B /* Theme */,
+				2F59433C8B084ADAE9B8DA52 /* Models */,
+				342A86E4FCC07F55E6820D64 /* Mock */,
+				0593E5C8D70011FB87A4DEE3 /* Components */,
+				00CDDD51FAAF9CFCD739C555 /* Features */,
+				3E8082FB7602084E265916C3 /* Resources */,
+				72FD7A90D26397897BE68996 /* Preview Content */,
+				AA000000000000000000AAAA /* AromaAlbum.app */,
+			);
+			path = AromaAlbum;
+			sourceTree = "<group>";
+		};
+		52E1782055DA7698B8750E61 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				313C3A69AC3BEF28944517D1 /* Components/Media/LiveImageView.swift */,
+				F0CBD3AEC9DBC976D883B833 /* Components/Media/HeroBanner.swift */,
+			);
+			name = Media;
+			sourceTree = "<group>";
+		};
+		72FD7A90D26397897BE68996 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		876F50FDED56524852A306F2 /* Device */ = {
+			isa = PBXGroup;
+			children = (
+				4D019D8EB8AEC5411016C0D8 /* Components/Device/CatDeviceView.swift */,
+				3E85286F7E6D68D0B269DBDE /* Components/Device/WakeOrb.swift */,
+				F311A90723F0F151642D2B59 /* Components/Device/SprayParticleEffect.swift */,
+			);
+			name = Device;
+			sourceTree = "<group>";
+		};
+		8E45CA3BFD7526DE326D3592 /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				69D5B00B564B3AFF3E6E53FA /* Features/Album/AlbumView.swift */,
+				175A5097E44900B61B0F69F3 /* Features/Album/AlbumFilterBar.swift */,
+				E3E13242479BD570448A853D /* Features/Album/MemoryDetailView.swift */,
+				D1671566148C6335ABAA309D /* Features/Album/MemoryDetail+ScentSection.swift */,
+				9ADF44C13B31F0C7ED78CAA2 /* Features/Album/MemoryDetail+ActionsBar.swift */,
+				08F301131506B82F7404DF8B /* Features/Album/MemoryMapView.swift */,
+				411D1D25F78DDDD5C11B9FF7 /* Features/Album/MemoryEditView.swift */,
+			);
+			name = Album;
+			sourceTree = "<group>";
+		};
+		97FCD282B3B5F0944C93908A /* Misc */ = {
+			isa = PBXGroup;
+			children = (
+				D3583C079952A05916E47F3B /* Components/Misc/ChatBubble.swift */,
+				EC6816A92888CBD2A6AF8B06 /* Components/Misc/EmptyStateView.swift */,
+				75D984CC837A0AD6BD8E75F9 /* Components/Misc/LoadingDots.swift */,
+			);
+			name = Misc;
+			sourceTree = "<group>";
+		};
+		B52270582359BDBD2C6AA4DD /* Sharing */ = {
+			isa = PBXGroup;
+			children = (
+				D306B54EAD9E57BDA20121BC /* Features/Sharing/QRShareSheet.swift */,
+				366BC1055C02082312156DF2 /* Features/Sharing/QRCodeGenerator.swift */,
+			);
+			name = Sharing;
+			sourceTree = "<group>";
+		};
+		D3DC7531C6C3954D453D8C48 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				753A69BDE68E56BA3259C45E /* App/AromaAlbumApp.swift */,
+				A65F1753A4261E6276CAD281 /* App/RootTabView.swift */,
+				51E4B24E94222076DA8E8654 /* App/AppState.swift */,
+				7BD13A4AB300DE0DB706839A /* App/LaunchScreenView.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		D64B23FB9C8BC2809466651D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				7350D95B67EC030D0C932C56 /* Features/Home/HomeView.swift */,
+				BFDB2D315E4222411C095B6C /* Features/Home/DeviceStatusCard.swift */,
+				BF5508DBCCDF6036BD0E8614 /* Features/Home/CurrentMoodSection.swift */,
+				A534E5BEB1723A556019572B /* Features/Home/QuickSprayBar.swift */,
+				80BCE66032941D83DA08BEDA /* Features/Home/LatestMemoryStrip.swift */,
+			);
+			name = Home;
+			sourceTree = "<group>";
+		};
+		E3E807DC539287A382F2ECE9 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				85DC3FCA5A4DCAC61659CD52 /* Features/Onboarding/OnboardingView.swift */,
+				19073981744FD4388F5975F1 /* Features/Onboarding/OnboardingSlide.swift */,
+			);
+			name = Onboarding;
+			sourceTree = "<group>";
+		};
+		ECF0CA8A6AE5AE34E98CC2C7 /* Scent */ = {
+			isa = PBXGroup;
+			children = (
+				A3F2CDD1C6D5930320E0D44C /* Components/Scent/ScentChip.swift */,
+				334078A26B93481CBB206E8D /* Components/Scent/ScentRing.swift */,
+				7D50625877D8EEE3E4312AA5 /* Components/Scent/ScentTimeline.swift */,
+				3340FC4494B405DD18537B9F /* Components/Scent/BottleLevel.swift */,
+			);
+			name = Scent;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6CE7974FF30D655A8D867702 /* AromaAlbum */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCFD0EEED73A654C234E4A05 /* Build configuration list for PBXNativeTarget "AromaAlbum" */;
+			buildPhases = (
+				F12E50C6E3E092301CA2FDCF /* Sources */,
+				9576FE3DE7E58EC837F1D7D3 /* Frameworks */,
+				3513DE112FA723B6CC929F3A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AromaAlbum;
+			productName = AromaAlbum;
+			productReference = AA000000000000000000AAAA /* AromaAlbum.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		65F1EFFC8A7AD72EB1FDAFB9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6CE7974FF30D655A8D867702 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C3ACF7CB604C488029962C5D /* Build configuration list for PBXProject "AromaAlbum" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 519563461DF6F0A063089065 /* AromaAlbum */;
+			productRefGroup = 519563461DF6F0A063089065 /* AromaAlbum */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6CE7974FF30D655A8D867702 /* AromaAlbum */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3513DE112FA723B6CC929F3A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000000000000000000BBBB /* Resources/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F12E50C6E3E092301CA2FDCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FBEF18D83E212890FB0261F /* App/AromaAlbumApp.swift in Sources */,
+				9A1DC94404CFD941F9D75626 /* App/RootTabView.swift in Sources */,
+				C870449893F8C74E9A9E14B9 /* App/AppState.swift in Sources */,
+				54878EF572C9A3CCF8D05DC7 /* App/LaunchScreenView.swift in Sources */,
+				0B55558C7AB13DF64AE2459D /* Theme/Color+Brand.swift in Sources */,
+				9DF72B956E2C2B13CEBB65B3 /* Theme/Color+Scent.swift in Sources */,
+				2199AC2760DA8BCC02B62AD3 /* Theme/Font+Typography.swift in Sources */,
+				F5F918EF10F5999233045D11 /* Theme/Spacing.swift in Sources */,
+				2EEB6BAFE0D9A6180FBB04D3 /* Theme/Radius.swift in Sources */,
+				7419A3460C557BC440BEF2AC /* Theme/Shadow+Style.swift in Sources */,
+				AC4AB035B40704EE8174698E /* Theme/Haptic.swift in Sources */,
+				137E20C34975DD9437CBE6F5 /* Models/Memory.swift in Sources */,
+				F380E2F8B42B9883CAA7FE4C /* Models/ScentRecipe.swift in Sources */,
+				65B0039CCECDB366574A4660 /* Models/ScentFamily.swift in Sources */,
+				61D68CAE4F3A0AF4392C45E4 /* Models/BottleSlot.swift in Sources */,
+				FD2CA291905D067F33EDACEA /* Models/Device.swift in Sources */,
+				A2FBC22E9862EB92C6B2F885 /* Models/DeviceSkin.swift in Sources */,
+				5D2D4BA174B9A1F167E8B590 /* Models/EmotionTag.swift in Sources */,
+				77F03D9AB7C60CF7826166AF /* Models/SceneType.swift in Sources */,
+				FD068EBACB078BC6521AEC5C /* Models/User.swift in Sources */,
+				47D71F454D15735505D6DE45 /* Models/Subscription.swift in Sources */,
+				C0214D88AFDC9573FE51194C /* Mock/MockMemories.swift in Sources */,
+				0B6D9191C9FC9399056502A5 /* Mock/MockBottles.swift in Sources */,
+				281A82FA42DD5B12D0185C27 /* Mock/MockScentLibrary.swift in Sources */,
+				480332E9F0BBF6AA4B62AD5D /* Mock/MockDevice.swift in Sources */,
+				25C713B456F9CE54565A1B50 /* Mock/MockUser.swift in Sources */,
+				73A326963651FE647E1A597F /* Mock/MockChat.swift in Sources */,
+				13504A7508DB3BF5C13FEBC2 /* Components/Buttons/BrandButton.swift in Sources */,
+				4EFCC0CC4E1984EAA2361EAC /* Components/Buttons/GhostButton.swift in Sources */,
+				251279432F6A917458D24420 /* Components/Buttons/SprayHoldButton.swift in Sources */,
+				076DAF41A83C31A911821910 /* Components/Cards/GlassCard.swift in Sources */,
+				CC6FA8403B52F0CBDE0BE3FC /* Components/Cards/MemoryCard.swift in Sources */,
+				895C32B1DC6F7CCA5623DBB8 /* Components/Cards/ScentBottleCard.swift in Sources */,
+				E1BF30A632610AF3E518E89A /* Components/Scent/ScentChip.swift in Sources */,
+				FE8EDBF1CBDEC7BBCB553EA2 /* Components/Scent/ScentRing.swift in Sources */,
+				8E7FB72AAA02E2135499A2B0 /* Components/Scent/ScentTimeline.swift in Sources */,
+				0303D1ED0EA2E9EF6763BA13 /* Components/Scent/BottleLevel.swift in Sources */,
+				177B8EAA58E2873E0201C5C5 /* Components/Device/CatDeviceView.swift in Sources */,
+				F7A536600728C3D09A27EC99 /* Components/Device/WakeOrb.swift in Sources */,
+				C47AAB0C53E3DFA9008CBBF6 /* Components/Device/SprayParticleEffect.swift in Sources */,
+				468DB44BA0392BF5D600CCB5 /* Components/Media/LiveImageView.swift in Sources */,
+				15DFDDE4B7AB70054D6230DB /* Components/Media/HeroBanner.swift in Sources */,
+				7A4FB2F50DFDAC8C2E6313C7 /* Components/Misc/ChatBubble.swift in Sources */,
+				5750F55B978A5329094F2AD2 /* Components/Misc/EmptyStateView.swift in Sources */,
+				C46B30D523AD3FAF7EEF4E9D /* Components/Misc/LoadingDots.swift in Sources */,
+				00BB7123FBEED1C47E4E8A9E /* Features/Home/HomeView.swift in Sources */,
+				6F59D1D1B6CBFE52DB14BEF1 /* Features/Home/DeviceStatusCard.swift in Sources */,
+				632A8C6334C7858EA804CD83 /* Features/Home/CurrentMoodSection.swift in Sources */,
+				D9C99FB9C67B46A6DF1FD273 /* Features/Home/QuickSprayBar.swift in Sources */,
+				A86732D4B99A18C66A8A263C /* Features/Home/LatestMemoryStrip.swift in Sources */,
+				AC048DA1CC3987623CD3EA6C /* Features/Album/AlbumView.swift in Sources */,
+				0F1746220D0F5E1E7353ADC0 /* Features/Album/AlbumFilterBar.swift in Sources */,
+				4DE80515A6348A534E94FDED /* Features/Album/MemoryDetailView.swift in Sources */,
+				5A00CF0783496FE9169B9B21 /* Features/Album/MemoryDetail+ScentSection.swift in Sources */,
+				F3669726FD20C4C059811EEC /* Features/Album/MemoryDetail+ActionsBar.swift in Sources */,
+				9AC1ED9952171135A5750A13 /* Features/Album/MemoryMapView.swift in Sources */,
+				8A4C7C8A6EA9422B8C186CE4 /* Features/Album/MemoryEditView.swift in Sources */,
+				59532C20542C4D1A187F7956 /* Features/Capture/CaptureSheet.swift in Sources */,
+				DC84E74871367613DA93BB37 /* Features/Capture/CaptureStep_Wakeup.swift in Sources */,
+				8C7A6CFE02D0F785C7C88B45 /* Features/Capture/CaptureStep_LiveShot.swift in Sources */,
+				4F2F78B27F6F06CD2F3561C8 /* Features/Capture/CaptureStep_AIChoosing.swift in Sources */,
+				4BD07428F832026DD4DB4C93 /* Features/Capture/CaptureStep_Spraying.swift in Sources */,
+				CC2248BB95F8E1503EBFA082 /* Features/Capture/CaptureStep_Result.swift in Sources */,
+				D32C49AB4F881A9D09FCC99D /* Features/Scents/ScentsView.swift in Sources */,
+				CFE5773BEB845D1457A7F67D /* Features/Scents/BottlePanel.swift in Sources */,
+				9E01C9C7639A8F85EA66E2C4 /* Features/Scents/ScentLibrarySection.swift in Sources */,
+				A2011CB796E997C795E6E44D /* Features/Scents/ScentDetailView.swift in Sources */,
+				49BEB11E25F7791C0E1CF8AC /* Features/Scents/SeasonalCarousel.swift in Sources */,
+				7B827E48771170912E1FB8C6 /* Features/Scents/SubscriptionView.swift in Sources */,
+				E21CE78A912F1EF57CB1EF94 /* Features/Companion/AICompanionSheet.swift in Sources */,
+				7A6566C60C601DD5885E66F9 /* Features/Companion/CompanionMessageList.swift in Sources */,
+				6BA9A7300A205E15E89DC9E4 /* Features/Me/MeView.swift in Sources */,
+				B9770061DDCD229C71A3F89B /* Features/Me/ProfileHeader.swift in Sources */,
+				3DDB8A3D24105819FCEF7814 /* Features/Me/DeviceManageView.swift in Sources */,
+				2BD85F14BA3953E3A610A031 /* Features/Me/SkinPickerView.swift in Sources */,
+				E0C1F06D8ECE5BE7A3FF23EA /* Features/Me/SettingsView.swift in Sources */,
+				228A47D0A590D9A00FE466A7 /* Features/Me/AboutView.swift in Sources */,
+				6E510BBF4DD62C0F29EEDB7F /* Features/Onboarding/OnboardingView.swift in Sources */,
+				0EA6BBAFD36E1F41FB0731D1 /* Features/Onboarding/OnboardingSlide.swift in Sources */,
+				DBB3C2FAE00605647FFEA373 /* Features/Pairing/DevicePairingView.swift in Sources */,
+				658107297E9B67BA3BB9931E /* Features/Sharing/QRShareSheet.swift in Sources */,
+				0CC670BF051D41F498E5C42D /* Features/Sharing/QRCodeGenerator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0CF27B9E69DB346ACFCEF682 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0CF27B9E69DB346ACFCEF682T /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ZK5S65Q4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AromaAlbum/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haqimi.aromaalbum;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		33B8E48888B5B53BFECEB3EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		33B8E48888B5B53BFECEB3EFT /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ZK5S65Q4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AromaAlbum/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haqimi.aromaalbum;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C3ACF7CB604C488029962C5D /* Build configuration list for PBXProject "AromaAlbum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CF27B9E69DB346ACFCEF682 /* Debug */,
+				33B8E48888B5B53BFECEB3EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCFD0EEED73A654C234E4A05 /* Build configuration list for PBXNativeTarget "AromaAlbum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CF27B9E69DB346ACFCEF682T /* Debug */,
+				33B8E48888B5B53BFECEB3EFT /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 65F1EFFC8A7AD72EB1FDAFB9 /* Project object */;
+}
